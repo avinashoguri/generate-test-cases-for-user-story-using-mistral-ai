@@ -1,0 +1,50 @@
+[
+    {
+        "Sno": 1,
+        "UserStory ID": "US-10112",
+        "TestCaseID": "US-10112-TC-001",
+        "Testcase name": "Valid Login with Email and Password",
+        "steps to perform": [
+            "1. Navigate to the Sample Online Application login page",
+            "2. Enter a valid email address in the email field",
+            "3. Enter a valid password in the password field",
+            "4. Click on the 'Login' button"
+        ]
+    },
+    {
+        "Sno": 2,
+        "UserStory ID": "US-10112",
+        "TestCaseID": "US-10112-TC-002",
+        "Testcase name": "Invalid Login with Email and Password",
+        "steps to perform": [
+            "1. Navigate to the Sample Online Application login page",
+            "2. Enter an invalid email address in the email field",
+            "3. Enter an invalid password in the password field",
+            "4. Click on the 'Login' button"
+        ]
+    },
+    {
+        "Sno": 3,
+        "UserStory ID": "US-10112",
+        "TestCaseID": "US-10112-TC-003",
+        "Testcase name": "Login with empty email field",
+        "steps to perform": [
+            "1. Navigate to the Sample Online Application login page",
+            "2. Leave the email field empty",
+            "3. Enter a valid password in the password field",
+            "4. Click on the 'Login' button"
+        ]
+    },
+    {
+        "Sno": 4,
+        "UserStory ID": "US-10112",
+        "TestCaseID": "US-10112-TC-004",
+        "Testcase name": "Login with empty password field",
+        "steps to perform": [
+            "1. Navigate to the Sample Online Application login page",
+            "2. Enter a valid email address in the email field",
+            "3. Leave the password field empty",
+                        "4. Click on the 'Login' button"
+                    ]
+                }
+            ]
